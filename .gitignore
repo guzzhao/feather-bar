@@ -1,0 +1,17 @@
+# Rust build outputs
+/target/
+**/*.rs.bk
+*.pdb
+
+# Release packaging outputs
+/dist/
+*.zip
+
+# Runtime user config
+config.toml
+
+# IDE / OS metadata
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
